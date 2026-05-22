@@ -15,6 +15,7 @@
 | Parking                 | $35/day     | Preferred parking: $50/day           |
 
 > 🎟️ All tickets include access to daytime shows, parades, and fireworks.
+> Link to purchase or view tickets: https://wonderworld.com/tickets.
 
 ---
 
